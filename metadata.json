@@ -1,0 +1,8 @@
+{
+  "name": "Muruganandham Family Housewarming Invitation",
+  "description": "A pastel rose 3D animated Tamil housewarming invitation for January 20, 2027 featuring opening and closing times, calendar marking, and automatic reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
